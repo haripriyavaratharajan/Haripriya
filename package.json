@@ -1,0 +1,13 @@
+{
+  "name": "haripriya-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Haripriya V - Professional Full-Stack Developer Portfolio",
+  "scripts": {
+    "start": "npx --yes serve -l 3000 .",
+    "docker:build": "docker build -t haripriya-portfolio .",
+    "docker:run": "docker run -d -p 8080:80 --name haripriya-portfolio haripriya-portfolio",
+    "docker:stop": "docker stop haripriya-portfolio && docker rm haripriya-portfolio",
+    "docker:compose": "docker compose up -d"
+  }
+}
